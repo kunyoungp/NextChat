@@ -1740,6 +1740,23 @@ export function Settings() {
               }
             ></input>
           </ListItem>
+          <ListItem
+            title={Locale.Settings.AutoSaveDraft.Title}
+            subTitle={Locale.Settings.AutoSaveDraft.SubTitle}
+          >
+            <input
+              aria-label={Locale.Settings.AutoSaveDraft.Title}
+              type="checkbox"
+              checked={config.enableAutoSaveDraft}
+              data-testid="enable-auto-save-draft-checkbox"
+              onChange={(e) =>
+                updateConfig(
+                  (config) =>
+                    (config.enableAutoSaveDraft = e.currentTarget.checked),
+                )
+              }
+            ></input>
+          </ListItem>
         </List>
 
         <SyncItems />
