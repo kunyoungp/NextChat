@@ -200,6 +200,10 @@ const jp: PartialLocaleType = {
       Title: "自動タイトル生成",
       SubTitle: "チャット内容に基づいて適切なタイトルを生成",
     },
+    AutoSaveDraft: {
+      Title: "自動下書き保存",
+      SubTitle: "データ損失を防ぐため、未完成のメッセージを自動的に保存",
+    },
     Sync: {
       CloudState: "クラウドデータ",
       NotSyncYet: "まだ同期されていません",

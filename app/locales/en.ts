@@ -222,6 +222,10 @@ const en: LocaleType = {
       Title: "Auto Generate Title",
       SubTitle: "Generate a suitable title based on the conversation content",
     },
+    AutoSaveDraft: {
+      Title: "Auto Save Draft",
+      SubTitle: "Automatically save unfinished messages to prevent data loss",
+    },
     Sync: {
       CloudState: "Last Update",
       NotSyncYet: "Not sync yet",

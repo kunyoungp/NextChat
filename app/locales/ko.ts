@@ -220,6 +220,10 @@ const ko: PartialLocaleType = {
       Title: "제목 자동 생성",
       SubTitle: "대화 내용에 따라 적절한 제목 생성",
     },
+    AutoSaveDraft: {
+      Title: "자동 임시 저장",
+      SubTitle: "데이터 손실 방지를 위해 미완성 메시지를 자동으로 저장",
+    },
     Sync: {
       CloudState: "클라우드 데이터",
       NotSyncYet: "아직 동기화되지 않았습니다.",
